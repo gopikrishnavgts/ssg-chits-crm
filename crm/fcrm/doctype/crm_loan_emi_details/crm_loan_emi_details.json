@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "creation": "2026-03-17 17:40:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loan_type",
+  "emi_amount",
+  "remaining_duration"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "loan_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Loan Type"
+  },
+  {
+   "columns": 3,
+   "fieldname": "emi_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "EMI Amount"
+  },
+  {
+   "columns": 3,
+   "fieldname": "remaining_duration",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remaining Duration"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-17 17:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "FCRM",
+ "name": "CRM Loan EMI Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

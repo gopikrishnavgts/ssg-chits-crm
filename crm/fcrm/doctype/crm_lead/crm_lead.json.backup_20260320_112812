@@ -1,0 +1,1096 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2023-07-24 12:19:39.616298",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "email_append_to": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "details",
+  "organization",
+  "website",
+  "territory",
+  "industry",
+  "job_title",
+  "source",
+  "lead_owner",
+  "person_tab",
+  "salutation",
+  "first_name",
+  "last_name",
+  "email",
+  "mobile_no",
+  "column_break_person",
+  "alternate_number",
+  "date_of_birth",
+  "age",
+  "personal_information_section",
+  "marital_status",
+  "number_of_dependents",
+  "column_break_personal",
+  "father_name",
+  "spouse_name",
+  "kyc_documents_section",
+  "aadhaar_number",
+  "pan_number",
+  "column_break_kyc",
+  "aadhaar_document",
+  "pan_document",
+  "address_details_section",
+  "same_as_permanent_address",
+  "permanent_address_line_1",
+  "permanent_address_line_2",
+  "permanent_city",
+  "permanent_state",
+  "column_break_address",
+  "permanent_pincode",
+  "permanent_country",
+  "permanent_address_proof_document",
+  "current_address_section",
+  "current_address_line_1",
+  "current_address_line_2",
+  "current_city",
+  "current_state",
+  "column_break_current_address",
+  "current_pincode",
+  "current_country",
+  "current_address_proof_document",
+  "employment_business_section",
+  "occupation_type",
+  "company_business_name",
+  "column_break_employment",
+  "job_business_role",
+  "years_in_current_job",
+  "office_business_address",
+  "financial_information_section",
+  "monthly_income_range",
+  "monthly_savings_capacity",
+  "column_break_financial",
+  "existing_chits_participating",
+  "existing_chit_id",
+  "existing_loan_emi_section",
+  "existing_loan_emi_details",
+  "chit_interest_section",
+  "purpose_of_joining",
+  "expected_time_to_take_amount",
+  "column_break_chit",
+  "chit_scheme_preference",
+  "comfortable_monthly_installment",
+  "residence_stability_section",
+  "residence_type",
+  "column_break_residence",
+  "years_at_current_address",
+  "banking_details_section",
+  "bank_name",
+  "account_number",
+  "column_break_banking",
+  "ifsc_code",
+  "preferred_payment_method",
+  "guarantor_surety_section",
+  "surety_1_name",
+  "surety_1_relationship",
+  "surety_1_mobile",
+  "column_break_surety1",
+  "surety_1_occupation",
+  "surety_1_property_details",
+  "section_break_surety2",
+  "surety_2_name",
+  "surety_2_relationship",
+  "surety_2_mobile",
+  "column_break_surety2",
+  "surety_2_occupation",
+  "surety_2_property_details",
+  "references_section",
+  "reference_name",
+  "reference_mobile",
+  "column_break_reference",
+  "reference_relationship",
+  "surety_security_section",
+  "chit_pledge",
+  "property_document",
+  "column_break_security",
+  "fixed_deposit",
+  "lic_government_bond",
+  "approval_section",
+  "approved_chit_scheme",
+  "approved_by",
+  "column_break_approval",
+  "approval_date",
+  "referred_by",
+  "route",
+  "organization_tab",
+  "section_break_uixv",
+  "naming_series",
+  "lead_name",
+  "middle_name",
+  "gender",
+  "phone",
+  "column_break_dbsv",
+  "status",
+  "no_of_employees",
+  "annual_revenue",
+  "image",
+  "converted",
+  "products_tab",
+  "products",
+  "section_break_ggwh",
+  "total",
+  "column_break_uisv",
+  "net_total",
+  "sla_tab",
+  "sla",
+  "sla_creation",
+  "column_break_ffnp",
+  "sla_status",
+  "communication_status",
+  "response_details_section",
+  "response_by",
+  "column_break_pweh",
+  "first_response_time",
+  "first_responded_on",
+  "section_break_xnpz",
+  "rolling_responses",
+  "section_break_kikl",
+  "column_break_ygds",
+  "last_response_time",
+  "column_break_tcqb",
+  "last_responded_on",
+  "log_tab",
+  "status_change_log",
+  "syncing_tab",
+  "facebook_lead_id",
+  "column_break_ixmu",
+  "facebook_form_id",
+  "lost_details_tab",
+  "lost_reason",
+  "lost_notes"
+ ],
+ "fields": [
+  {
+   "default": "CRM-LEAD-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "CRM-LEAD-.YYYY.-"
+  },
+  {
+   "fieldname": "salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Salutation"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Link",
+   "label": "Gender",
+   "options": "Gender"
+  },
+  {
+   "default": "New",
+   "fieldname": "status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "CRM Lead Status",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email",
+   "search_index": 1
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No.",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "section_break_uixv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_dbsv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "no_of_employees",
+   "fieldtype": "Select",
+   "label": "No. of Employees",
+   "options": "1-10\n11-50\n51-200\n201-500\n501-1000\n1000+"
+  },
+  {
+   "fieldname": "annual_revenue",
+   "fieldtype": "Currency",
+   "label": "Annual Revenue"
+  },
+  {
+   "fieldname": "lead_owner",
+   "fieldtype": "Link",
+   "label": "Lead Owner",
+   "options": "User"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Link",
+   "label": "Source",
+   "options": "CRM Lead Source"
+  },
+  {
+   "fieldname": "industry",
+   "fieldtype": "Link",
+   "label": "Industry",
+   "options": "CRM Industry"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Image",
+   "print_hide": 1
+  },
+  {
+   "fieldname": "lead_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "search_index": 1
+  },
+  {
+   "fieldname": "job_title",
+   "fieldtype": "Data",
+   "label": "Job Title"
+  },
+  {
+   "fieldname": "organization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Others",
+   "read_only": 1
+  },
+  {
+   "fieldname": "organization",
+   "fieldtype": "Data",
+   "label": "Organization"
+  },
+  {
+   "default": "0",
+   "fieldname": "converted",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Converted"
+  },
+  {
+   "fieldname": "person_tab",
+   "fieldtype": "Tab Break",
+   "label": "Person"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "sla_tab",
+   "fieldtype": "Tab Break",
+   "label": "SLA",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sla",
+   "fieldtype": "Link",
+   "label": "SLA",
+   "options": "CRM Service Level Agreement"
+  },
+  {
+   "fieldname": "sla_creation",
+   "fieldtype": "Datetime",
+   "label": "SLA Creation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ffnp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sla_status",
+   "fieldtype": "Select",
+   "label": "SLA Status",
+   "options": "\nFirst Response Due\nRolling Response Due\nFailed\nFulfilled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "response_details_section",
+   "fieldtype": "Section Break",
+   "label": "Response Details"
+  },
+  {
+   "fieldname": "response_by",
+   "fieldtype": "Datetime",
+   "label": "Response By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pweh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_response_time",
+   "fieldtype": "Duration",
+   "label": "First Response Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_responded_on",
+   "fieldtype": "Datetime",
+   "label": "First Responded On",
+   "read_only": 1
+  },
+  {
+   "default": "Open",
+   "fieldname": "communication_status",
+   "fieldtype": "Link",
+   "label": "Communication Status",
+   "options": "CRM Communication Status"
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "CRM Territory"
+  },
+  {
+   "fieldname": "log_tab",
+   "fieldtype": "Tab Break",
+   "label": "Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_change_log",
+   "fieldtype": "Table",
+   "label": "Status Change Log",
+   "options": "CRM Status Change Log"
+  },
+  {
+   "fieldname": "products_tab",
+   "fieldtype": "Tab Break",
+   "label": "Products"
+  },
+  {
+   "fieldname": "products",
+   "fieldtype": "Table",
+   "label": "Products",
+   "options": "CRM Products"
+  },
+  {
+   "fieldname": "section_break_ggwh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total",
+   "fieldtype": "Currency",
+   "label": "Total",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uisv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Total after discount",
+   "fieldname": "net_total",
+   "fieldtype": "Currency",
+   "label": "Net Total",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "syncing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Syncing"
+  },
+  {
+   "fieldname": "facebook_lead_id",
+   "fieldtype": "Data",
+   "label": "Facebook Lead ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_ixmu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facebook_form_id",
+   "fieldtype": "Data",
+   "label": "Facebook Form ID"
+  },
+  {
+   "fieldname": "section_break_kikl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "rolling_responses",
+   "fieldtype": "Table",
+   "label": "Rolling Responses",
+   "options": "CRM Rolling Response Time"
+  },
+  {
+   "fieldname": "section_break_xnpz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "last_response_time",
+   "fieldtype": "Duration",
+   "label": "Last Response Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tcqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_responded_on",
+   "fieldtype": "Datetime",
+   "label": "Last Responded On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ygds",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lost_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lost Details"
+  },
+  {
+   "fieldname": "lost_reason",
+   "fieldtype": "Link",
+   "label": "Lost Reason",
+   "options": "CRM Lost Reason"
+  },
+  {
+   "fieldname": "lost_notes",
+   "fieldtype": "Text",
+   "label": "Lost Notes",
+   "mandatory_depends_on": "eval: doc.lost_reason == \"Other\""
+  },
+  {
+   "fieldname": "column_break_person",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "personal_information_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Information"
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Select",
+   "label": "Marital Status",
+   "options": "\nSingle\nMarried",
+   "reqd": 1
+  },
+  {
+   "fieldname": "number_of_dependents",
+   "fieldtype": "Int",
+   "label": "Number of Dependents"
+  },
+  {
+   "fieldname": "column_break_personal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "label": "Father's Name"
+  },
+  {
+   "depends_on": "eval:doc.marital_status=='Married'",
+   "fieldname": "spouse_name",
+   "fieldtype": "Data",
+   "label": "Spouse Name"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "kyc_documents_section",
+   "fieldtype": "Section Break",
+   "label": "KYC Documents"
+  },
+  {
+   "fieldname": "aadhaar_number",
+   "fieldtype": "Data",
+   "label": "Aadhaar Number"
+  },
+  {
+   "fieldname": "pan_number",
+   "fieldtype": "Data",
+   "label": "PAN Number"
+  },
+  {
+   "fieldname": "column_break_kyc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "aadhaar_document",
+   "fieldtype": "Attach",
+   "label": "Aadhaar Document"
+  },
+  {
+   "fieldname": "pan_document",
+   "fieldtype": "Attach",
+   "label": "PAN Document"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "address_details_section",
+   "fieldtype": "Section Break",
+   "label": "Address Details"
+  },
+  {
+   "default": "1",
+   "fieldname": "same_as_permanent_address",
+   "fieldtype": "Check",
+   "label": "Current Address Same as Permanent Address"
+  },
+  {
+   "fieldname": "permanent_address_line_1",
+   "fieldtype": "Data",
+   "label": "Permanent Address Line 1"
+  },
+  {
+   "fieldname": "permanent_address_line_2",
+   "fieldtype": "Data",
+   "label": "Permanent Address Line 2"
+  },
+  {
+   "fieldname": "permanent_city",
+   "fieldtype": "Data",
+   "label": "Permanent City"
+  },
+  {
+   "fieldname": "permanent_state",
+   "fieldtype": "Data",
+   "label": "Permanent State"
+  },
+  {
+   "fieldname": "column_break_address",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "permanent_pincode",
+   "fieldtype": "Data",
+   "label": "Permanent Pincode"
+  },
+  {
+   "fieldname": "permanent_country",
+   "fieldtype": "Link",
+   "label": "Permanent Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "permanent_address_proof_document",
+   "fieldtype": "Attach",
+   "label": "Permanent Address Proof Document"
+  },
+  {
+   "collapsible": 1,
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_address_section",
+   "fieldtype": "Section Break",
+   "label": "Current Address"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_address_line_1",
+   "fieldtype": "Data",
+   "label": "Current Address Line 1"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_address_line_2",
+   "fieldtype": "Data",
+   "label": "Current Address Line 2"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_city",
+   "fieldtype": "Data",
+   "label": "Current City"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_state",
+   "fieldtype": "Data",
+   "label": "Current State"
+  },
+  {
+   "fieldname": "column_break_current_address",
+   "fieldtype": "Column Break",
+   "depends_on": "eval:doc.same_as_permanent_address==0"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_pincode",
+   "fieldtype": "Data",
+   "label": "Current Pincode"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_country",
+   "fieldtype": "Data",
+   "label": "Current Country"
+  },
+  {
+   "depends_on": "eval:doc.same_as_permanent_address==0",
+   "fieldname": "current_address_proof_document",
+   "fieldtype": "Attach",
+   "label": "Current Address Proof Document"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "employment_business_section",
+   "fieldtype": "Section Break",
+   "label": "Employment / Business Information"
+  },
+  {
+   "fieldname": "occupation_type",
+   "fieldtype": "Select",
+   "label": "Occupation Type",
+   "options": "\nGovernment Employee\nPrivate Employee\nBusiness Owner\nSelf Employed\nOther"
+  },
+  {
+   "fieldname": "company_business_name",
+   "fieldtype": "Data",
+   "label": "Company / Business Name"
+  },
+  {
+   "fieldname": "column_break_employment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_business_role",
+   "fieldtype": "Data",
+   "label": "Job / Business Role"
+  },
+  {
+   "fieldname": "years_in_current_job",
+   "fieldtype": "Int",
+   "label": "Years in Current Job / Business"
+  },
+  {
+   "fieldname": "office_business_address",
+   "fieldtype": "Small Text",
+   "label": "Office / Business Address"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "financial_information_section",
+   "fieldtype": "Section Break",
+   "label": "Financial Information"
+  },
+  {
+   "fieldname": "monthly_income_range",
+   "fieldtype": "Select",
+   "label": "Monthly Income (Approx)",
+   "options": "\nBelow \u20b91,00,000\n\u20b91,00,000 - \u20b93,00,000\n\u20b93,00,000 - \u20b95,00,000\n\u20b95,00,000 - \u20b910,00,000\nAbove \u20b910,00,000"
+  },
+  {
+   "fieldname": "monthly_savings_capacity",
+   "fieldtype": "Select",
+   "label": "Monthly Savings Capacity",
+   "options": "\nBelow \u20b95,000\n\u20b95,000 - \u20b910,000\n\u20b910,000 - \u20b925,000\nAbove \u20b925,000"
+  },
+  {
+   "fieldname": "column_break_financial",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "existing_chits_participating",
+   "fieldtype": "Select",
+   "label": "Existing Chits Participating",
+   "options": "\nNone\n1 Chit\n2 Chits\n3+ More"
+  },
+  {
+   "depends_on": "eval:doc.existing_chits_participating && doc.existing_chits_participating != 'None'",
+   "fieldname": "existing_chit_id",
+   "fieldtype": "Small Text",
+   "label": "Existing Chit ID(s)",
+   "description": "Enter the Chit ID(s) - one per line if multiple"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "existing_loan_emi_section",
+   "fieldtype": "Section Break",
+   "label": "Existing Financial Commitments"
+  },
+  {
+   "fieldname": "existing_loan_emi_details",
+   "fieldtype": "Table",
+   "label": "Loan / EMI Details",
+   "options": "CRM Loan EMI Details"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "chit_interest_section",
+   "fieldtype": "Section Break",
+   "label": "Chit Interest Details"
+  },
+  {
+   "fieldname": "purpose_of_joining",
+   "fieldtype": "Select",
+   "label": "Purpose of Joining the Chit",
+   "options": "\nBusiness Investment\nHouse Construction\nMarriage Expenses\nEducation\nSavings\nEmergency Fund\nOther"
+  },
+  {
+   "fieldname": "expected_time_to_take_amount",
+   "fieldtype": "Select",
+   "label": "Expected Time to Take Chit Amount",
+   "options": "\nImmediately (1-6)\nMiddle Months (7-15)\nEnd of Chit (16-20)"
+  },
+  {
+   "fieldname": "column_break_chit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "chit_scheme_preference",
+   "fieldtype": "Select",
+   "label": "Chit Scheme Preference",
+   "options": "\n\u20b91,00,000\n\u20b92,00,000\n\u20b95,00,000\n\u20b910,00,000\nOther"
+  },
+  {
+   "fieldname": "comfortable_monthly_installment",
+   "fieldtype": "Currency",
+   "label": "Comfortable Monthly Installment"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "residence_stability_section",
+   "fieldtype": "Section Break",
+   "label": "Residence Stability"
+  },
+  {
+   "fieldname": "residence_type",
+   "fieldtype": "Select",
+   "label": "Residence Type",
+   "options": "\nOwn House\nRented House\nLiving with Family"
+  },
+  {
+   "fieldname": "column_break_residence",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "years_at_current_address",
+   "fieldtype": "Select",
+   "label": "Years at Current Address",
+   "options": "\nLess than 1 Year\n1 - 3 Years\n3 - 5 Years\nMore than 5 Years"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "banking_details_section",
+   "fieldtype": "Section Break",
+   "label": "Banking Details"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "label": "Account Number"
+  },
+  {
+   "fieldname": "column_break_banking",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ifsc_code",
+   "fieldtype": "Data",
+   "label": "IFSC Code"
+  },
+  {
+   "fieldname": "preferred_payment_method",
+   "fieldtype": "Select",
+   "label": "Preferred Payment Method",
+   "options": "\nCash\nBank Transfer"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "guarantor_surety_section",
+   "fieldtype": "Section Break",
+   "label": "Guarantor / Surety Information"
+  },
+  {
+   "fieldname": "surety_1_name",
+   "fieldtype": "Data",
+   "label": "Surety 1 Name"
+  },
+  {
+   "fieldname": "surety_1_relationship",
+   "fieldtype": "Data",
+   "label": "Relationship"
+  },
+  {
+   "fieldname": "surety_1_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "column_break_surety1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "surety_1_occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "surety_1_property_details",
+   "fieldtype": "Small Text",
+   "label": "Property / Asset Details"
+  },
+  {
+   "fieldname": "section_break_surety2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "surety_2_name",
+   "fieldtype": "Data",
+   "label": "Surety 2 Name"
+  },
+  {
+   "fieldname": "surety_2_relationship",
+   "fieldtype": "Data",
+   "label": "Relationship"
+  },
+  {
+   "fieldname": "surety_2_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "column_break_surety2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "surety_2_occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "surety_2_property_details",
+   "fieldtype": "Small Text",
+   "label": "Property / Asset Details"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "references_section",
+   "fieldtype": "Section Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "reference_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "column_break_reference",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_relationship",
+   "fieldtype": "Data",
+   "label": "Relationship"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "surety_security_section",
+   "fieldtype": "Section Break",
+   "label": "Surety / Security Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "chit_pledge",
+   "fieldtype": "Check",
+   "label": "1 Chit Pledge"
+  },
+  {
+   "default": "0",
+   "fieldname": "property_document",
+   "fieldtype": "Check",
+   "label": "Property Document"
+  },
+  {
+   "fieldname": "column_break_security",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "fixed_deposit",
+   "fieldtype": "Check",
+   "label": "Fixed Deposit"
+  },
+  {
+   "default": "0",
+   "fieldname": "lic_government_bond",
+   "fieldtype": "Check",
+   "label": "LIC / Government Bond"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approved_chit_scheme",
+   "fieldtype": "Data",
+   "label": "Approved Chit Scheme"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_approval",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "referred_by",
+   "fieldtype": "Data",
+   "label": "Referred By"
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Data",
+   "label": "Route"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "image",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-23 12:43:59.038277",
+ "modified_by": "Administrator",
+ "module": "FCRM",
+ "name": "CRM Lead",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sender_field": "email",
+ "sender_name_field": "first_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "lead_name",
+ "track_changes": 1
+}
