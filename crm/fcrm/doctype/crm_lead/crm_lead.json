@@ -481,10 +481,10 @@
   },
   {
    "depends_on": "eval:doc.existing_chits_participating && doc.existing_chits_participating != 'None'",
+   "description": "Enter the Chit ID(s) - one per line if multiple",
    "fieldname": "existing_chit_id",
    "fieldtype": "Small Text",
-   "label": "Existing Chit ID(s)",
-   "description": "Enter the Chit ID(s) - one per line if multiple"
+   "label": "Existing Chit ID(s)"
   },
   {
    "collapsible": 1,
@@ -534,7 +534,7 @@
  "image_field": "image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-02-23 12:43:59.038277",
+ "modified": "2026-03-20 20:17:12.066989",
  "modified_by": "Administrator",
  "module": "FCRM",
  "name": "CRM Lead",

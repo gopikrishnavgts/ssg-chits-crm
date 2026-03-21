@@ -18,14 +18,11 @@ class CRMDeal(Document):
 	from typing import TYPE_CHECKING
 
 	if TYPE_CHECKING:
-		from frappe.types import DF
-
 		from crm.fcrm.doctype.crm_contacts.crm_contacts import CRMContacts
 		from crm.fcrm.doctype.crm_products.crm_products import CRMProducts
-		from crm.fcrm.doctype.crm_rolling_response_time.crm_rolling_response_time import (
-			CRMRollingResponseTime,
-		)
+		from crm.fcrm.doctype.crm_rolling_response_time.crm_rolling_response_time import CRMRollingResponseTime
 		from crm.fcrm.doctype.crm_status_change_log.crm_status_change_log import CRMStatusChangeLog
+		from frappe.types import DF
 
 		annual_revenue: DF.Currency
 		closed_date: DF.Date | None
@@ -37,12 +34,15 @@ class CRMDeal(Document):
 		deal_value: DF.Currency
 		email: DF.Data | None
 		exchange_rate: DF.Float
+		existing_liabilities_score: DF.Int
 		expected_closure_date: DF.Date | None
 		expected_deal_value: DF.Currency
 		first_name: DF.Data | None
 		first_responded_on: DF.Datetime | None
 		first_response_time: DF.Duration | None
 		gender: DF.Link | None
+		identity_stability_score: DF.Int
+		income_stability_score: DF.Int
 		industry: DF.Link | None
 		job_title: DF.Data | None
 		last_name: DF.Data | None
@@ -59,10 +59,13 @@ class CRMDeal(Document):
 		no_of_employees: DF.Literal["1-10", "11-50", "51-200", "201-500", "501-1000", "1000+"]
 		organization: DF.Link | None
 		organization_name: DF.Data | None
+		payment_capacity_score: DF.Int
 		phone: DF.Data | None
 		probability: DF.Percent
 		products: DF.Table[CRMProducts]
+		references_score: DF.Int
 		response_by: DF.Datetime | None
+		risk_level: DF.Literal["", "Low Risk", "Medium Risk", "High Risk"]
 		rolling_responses: DF.Table[CRMRollingResponseTime]
 		salutation: DF.Link | None
 		sla: DF.Link | None
@@ -71,8 +74,10 @@ class CRMDeal(Document):
 		source: DF.Link | None
 		status: DF.Link
 		status_change_log: DF.Table[CRMStatusChangeLog]
+		surety_strength_score: DF.Int
 		territory: DF.Link | None
 		total: DF.Currency
+		total_risk_score: DF.Int
 		website: DF.Data | None
 	# end: auto-generated types
 

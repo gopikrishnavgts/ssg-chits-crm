@@ -489,24 +489,24 @@
    "label": "Internal Risk Evaluation (Office Use Only)"
   },
   {
+   "description": "AUTO-CALCULATED (0-15): Own house+5yrs+KYC=15 | Rented+3yrs+KYC=12 | Rented 1-3yrs=8 | Recently shifted=4 | No address=0",
    "fieldname": "identity_stability_score",
    "fieldtype": "Int",
    "label": "Identity Stability",
-   "description": "AUTO-CALCULATED (0-15): Own house+5yrs+KYC=15 | Rented+3yrs+KYC=12 | Rented 1-3yrs=8 | Recently shifted=4 | No address=0",
    "read_only": 1
   },
   {
+   "description": "AUTO-CALCULATED (0-20): Govt/Stable=20 | Private 3+yrs=17 | Business 5+yrs=15 | Business 2-5yrs=11 | Self-employed=6 | Unclear=0",
    "fieldname": "income_stability_score",
    "fieldtype": "Int",
    "label": "Income Stability",
-   "description": "AUTO-CALCULATED (0-20): Govt/Stable=20 | Private 3+yrs=17 | Business 5+yrs=15 | Business 2-5yrs=11 | Self-employed=6 | Unclear=0",
    "read_only": 1
   },
   {
+   "description": "AUTO-CALCULATED (0-20): Installment <15% income=20 | 15-25%=15 | 25-35%=8 | >35%=3 | No proof=0",
    "fieldname": "payment_capacity_score",
    "fieldtype": "Int",
    "label": "Payment Capacity",
-   "description": "AUTO-CALCULATED (0-20): Installment <15% income=20 | 15-25%=15 | 25-35%=8 | >35%=3 | No proof=0",
    "read_only": 1
   },
   {
@@ -514,24 +514,24 @@
    "fieldtype": "Column Break"
   },
   {
+   "description": "AUTO-CALCULATED (0-15): No liabilities=15 | 1 EMI=12 | 2 obligations=8 | 3+ obligations=4 | Heavy debt=0",
    "fieldname": "existing_liabilities_score",
    "fieldtype": "Int",
    "label": "Existing Liabilities",
-   "description": "AUTO-CALCULATED (0-15): No liabilities=15 | 1 EMI=12 | 2 obligations=8 | 3+ obligations=4 | Heavy debt=0",
    "read_only": 1
   },
   {
+   "description": "AUTO-CALCULATED (0-20): Property/FD backed=20 | Two strong guarantors=16 | One strong+moderate=12 | Weak=6 | None=0",
    "fieldname": "surety_strength_score",
    "fieldtype": "Int",
    "label": "Surety Strength",
-   "description": "AUTO-CALCULATED (0-20): Property/FD backed=20 | Two strong guarantors=16 | One strong+moderate=12 | Weak=6 | None=0",
    "read_only": 1
   },
   {
+   "description": "AUTO-CALCULATED (0-10): Strong known family=10 | Good community=8 | Acceptable=5 | Unknown but no negatives=3 | Negative=0",
    "fieldname": "references_score",
    "fieldtype": "Int",
    "label": "References",
-   "description": "AUTO-CALCULATED (0-10): Strong known family=10 | Good community=8 | Acceptable=5 | Unknown but no negatives=3 | Negative=0",
    "read_only": 1
   },
   {
@@ -541,30 +541,30 @@
    "label": "Risk Assessment"
   },
   {
+   "bold": 1,
+   "description": "AUTO-CALCULATED (0-100): Sum of all scores above",
    "fieldname": "total_risk_score",
    "fieldtype": "Int",
    "label": "Total Score",
-   "bold": 1,
-   "read_only": 1,
-   "description": "AUTO-CALCULATED (0-100): Sum of all scores above"
+   "read_only": 1
   },
   {
    "fieldname": "column_break_risk2",
    "fieldtype": "Column Break"
   },
   {
+   "bold": 1,
+   "description": "AUTO-SET: 80-100=Low Risk | 60-79=Medium Risk | <60=High Risk",
    "fieldname": "risk_level",
    "fieldtype": "Select",
    "label": "Risk Level",
-   "bold": 1,
-   "options": "\nLow Risk\nMedium Risk\nHigh Risk",
-   "description": "AUTO-SET: 80-100=Low Risk | 60-79=Medium Risk | <60=High Risk"
+   "options": "\nLow Risk\nMedium Risk\nHigh Risk"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-02-23 12:40:47.943133",
+ "modified": "2026-03-20 20:15:08.460990",
  "modified_by": "Administrator",
  "module": "FCRM",
  "name": "CRM Deal",

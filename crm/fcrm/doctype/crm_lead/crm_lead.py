@@ -20,18 +20,23 @@ class CRMLead(Document):
 	from typing import TYPE_CHECKING
 
 	if TYPE_CHECKING:
+		from crm.fcrm.doctype.crm_products.crm_products import CRMProducts
+		from crm.fcrm.doctype.crm_rolling_response_time.crm_rolling_response_time import CRMRollingResponseTime
+		from crm.fcrm.doctype.crm_status_change_log.crm_status_change_log import CRMStatusChangeLog
 		from frappe.types import DF
 
-		from crm.fcrm.doctype.crm_products.crm_products import CRMProducts
-		from crm.fcrm.doctype.crm_rolling_response_time.crm_rolling_response_time import (
-			CRMRollingResponseTime,
-		)
-		from crm.fcrm.doctype.crm_status_change_log.crm_status_change_log import CRMStatusChangeLog
-
+		age: DF.Int
+		alternate_number: DF.Data | None
 		annual_revenue: DF.Currency
+		chit_scheme_preference: DF.Literal["", "\u20b91,00,000", "\u20b92,00,000", "\u20b95,00,000", "\u20b910,00,000", "Other"]
+		comfortable_monthly_installment: DF.Currency
 		communication_status: DF.Link | None
 		converted: DF.Check
+		date_of_birth: DF.Date | None
 		email: DF.Data | None
+		existing_chit_id: DF.SmallText | None
+		existing_chits_participating: DF.Literal["", "None", "1 Chit", "2 Chits", "3+ More"]
+		expected_time_to_take_amount: DF.Literal["", "Immediately (1-6)", "Middle Months (7-15)", "End of Chit (16-20)"]
 		facebook_form_id: DF.Data | None
 		facebook_lead_id: DF.Data | None
 		first_name: DF.Data
@@ -50,14 +55,19 @@ class CRMLead(Document):
 		lost_reason: DF.Link | None
 		middle_name: DF.Data | None
 		mobile_no: DF.Data | None
+		monthly_income_range: DF.Literal["", "Below \u20b91,00,000", "\u20b91,00,000 - \u20b93,00,000", "\u20b93,00,000 - \u20b95,00,000", "\u20b95,00,000 - \u20b910,00,000", "Above \u20b910,00,000"]
+		monthly_savings_capacity: DF.Literal["", "Below \u20b95,000", "\u20b95,000 - \u20b910,000", "\u20b910,000 - \u20b925,000", "Above \u20b925,000"]
 		naming_series: DF.Literal["CRM-LEAD-.YYYY.-"]
 		net_total: DF.Currency
 		no_of_employees: DF.Literal["1-10", "11-50", "51-200", "201-500", "501-1000", "1000+"]
 		organization: DF.Data | None
 		phone: DF.Data | None
 		products: DF.Table[CRMProducts]
+		purpose_of_joining: DF.Literal["", "Business Investment", "House Construction", "Marriage Expenses", "Education", "Savings", "Emergency Fund", "Other"]
+		referred_by: DF.Data | None
 		response_by: DF.Datetime | None
 		rolling_responses: DF.Table[CRMRollingResponseTime]
+		route: DF.Data | None
 		salutation: DF.Link | None
 		sla: DF.Link | None
 		sla_creation: DF.Datetime | None
