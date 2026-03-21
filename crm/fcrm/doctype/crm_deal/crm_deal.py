@@ -340,8 +340,10 @@ class CRMDeal(Document):
 		Calculate Existing Liabilities Score (0-15)
 		No liabilities=15 | 1 EMI=12 | 2 obligations=8 | 3+ obligations=4 | Heavy debt=0
 		"""
-		# Count number of existing liabilities from the table
-		liability_count = len(self.existing_loan_emi_details) if self.existing_loan_emi_details else 0
+		# Count number of existing liabilities from the table (defensive check)
+		liability_count = 0
+		if hasattr(self, 'existing_loan_emi_details') and self.existing_loan_emi_details:
+			liability_count = len(self.existing_loan_emi_details)
 
 		if liability_count == 0:
 			return 15
@@ -362,25 +364,33 @@ class CRMDeal(Document):
 		"""
 		score = 0
 
-		# Check for property/FD backing
-		has_property = bool(self.property_document)
-		has_fd = bool(self.fixed_deposit)
-		has_lic = bool(self.lic_government_bond)
-		has_pledge = bool(self.chit_pledge)
+		# Check for property/FD backing (defensive checks)
+		has_property = bool(getattr(self, 'property_document', None))
+		has_fd = bool(getattr(self, 'fixed_deposit', None))
+		has_lic = bool(getattr(self, 'lic_government_bond', None))
+		has_pledge = bool(getattr(self, 'chit_pledge', None))
 
 		# Count strong guarantors (with occupation and property details)
 		guarantor_count = 0
 
-		if self.surety_1_name and self.surety_1_occupation:
+		surety_1_name = getattr(self, 'surety_1_name', None)
+		surety_1_occupation = getattr(self, 'surety_1_occupation', None)
+		surety_1_property = getattr(self, 'surety_1_property_details', None)
+
+		if surety_1_name and surety_1_occupation:
 			guarantor_count += 1
-			if self.surety_1_property_details:
+			if surety_1_property:
 				score += 8  # Strong guarantor
 			else:
 				score += 4  # Moderate guarantor
 
-		if self.surety_2_name and self.surety_2_occupation:
+		surety_2_name = getattr(self, 'surety_2_name', None)
+		surety_2_occupation = getattr(self, 'surety_2_occupation', None)
+		surety_2_property = getattr(self, 'surety_2_property_details', None)
+
+		if surety_2_name and surety_2_occupation:
 			guarantor_count += 1
-			if self.surety_2_property_details:
+			if surety_2_property:
 				score += 8  # Strong guarantor
 			else:
 				score += 4  # Moderate guarantor
